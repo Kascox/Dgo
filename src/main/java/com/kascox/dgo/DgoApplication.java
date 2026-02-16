@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DgoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DgoApplication.class, args);
+       String apiKey = System.getenv("DASHSCOPE_API_KEY");
+       System.out.println(apiKey);
 	}
-
 }
